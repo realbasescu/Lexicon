@@ -42,3 +42,23 @@ Ce s-a schimbat: s-au ales intrările folositoare la citit, s-au scurtat, s-au l
 ## Aplicațiile / The apps
 
 Lexicon și Tălmaci folosesc / use Kotlin (JetBrains, Apache 2.0); Tălmaci folosește și / also uses LLVM libc++ (Apache 2.0 with LLVM exception).
+
+## Textul din scanări / Text in scans: `ocr-*.gz`
+
+Fișierele [tessdata_fast](https://github.com/tesseract-ocr/tessdata_fast) ale proiectului Tesseract, © Google Inc. și autorii Tesseract, **licența [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)** ([textul](licente/Apache-2.0.txt)). Sunt nemodificate: numai arhivate și redenumite. Le folosește „Citește o carte”.
+
+*The tessdata_fast files of the Tesseract project, © Google Inc. and the Tesseract authors, licensed under Apache 2.0. Unmodified: only compressed and renamed. Used by the reader “Citește o carte”.*
+
+| Pachet / Pack | Original |
+|---|---|
+| `ocr-de-1.gz` | [deu.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/deu.traineddata) |
+| `ocr-el-1.gz` | [ell.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/ell.traineddata) |
+| `ocr-en-1.gz` | [eng.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/eng.traineddata) |
+| `ocr-es-1.gz` | [spa.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/spa.traineddata) |
+| `ocr-fr-1.gz` | [fra.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/fra.traineddata) |
+| `ocr-grc-1.gz` | [grc.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/grc.traineddata) |
+| `ocr-he-1.gz` | [heb.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/heb.traineddata) |
+| `ocr-it-1.gz` | [ita.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/ita.traineddata) |
+| `ocr-la-1.gz` | [lat.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/lat.traineddata) |
+| `ocr-ro-1.gz` | [ron.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/ron.traineddata) |
+| `ocr-ru-1.gz` | [rus.traineddata](https://github.com/tesseract-ocr/tessdata_fast/blob/main/rus.traineddata) |
